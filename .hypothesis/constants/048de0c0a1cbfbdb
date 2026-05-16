@@ -1,0 +1,4 @@
+# file: C:\Users\geeno.perumal\Downloads\Voice_Assistant\voice_assistant\config.py
+# hypothesis_version: 6.151.9
+
+[0.0, 0.7, 0.9, 1.0, 150.0, 100, 300, 500, 1024, 16000, 'CONFIDENCE_THRESHOLD', 'Config', 'DEBUG_MODE', 'GEMINI_API_KEY', 'INFO', 'LOG_LEVEL', 'MAX_CONCURRENT_USERS', 'MAX_MEMORY_MB', 'RECOGNITION_LANGUAGE', 'VOICE_ID', 'VOICE_PITCH', 'VOICE_SPEED', 'ai_response_timeout', 'analytics.csv', 'analytics_file', 'audio_chunk_size', 'confidence_threshold', 'conversations.csv', 'conversations_file', 'data', 'data_directory', 'debug_mode', 'default', 'en-US', 'false', 'flac', 'gemini_api_key', 'log_file', 'log_format', 'log_level', 'max_concurrent_users', 'max_memory_usage_mb', 'mp3', 'performance', 'pitch', 'r', 'recognition_language', 'sample_rate', 'speed', 'supported_formats', 'true', 'voice_assistant.log', 'voice_id', 'voice_settings', 'volume', 'w', 'wav']

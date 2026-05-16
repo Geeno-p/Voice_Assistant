@@ -1,0 +1,68 @@
+# Core Voice Assistant Dependencies
+
+# Speech Recognition and Audio Processing
+SpeechRecognition==3.10.0
+PyAudio==0.2.11
+pydub==0.25.1
+
+# AI Integration
+google-generativeai==0.3.2
+
+# Data Processing and Analytics
+pandas==2.1.4
+numpy==1.24.3
+
+# Text-to-Speech
+pyttsx3==2.90
+gTTS==2.4.0
+
+# Web Interface
+streamlit==1.28.2
+
+# Audio File Support
+mutagen==1.47.0
+
+# HTTP Requests for API calls
+requests==2.31.0
+
+# Configuration and Environment
+python-dotenv==1.0.0
+
+# Testing Dependencies
+pytest==7.4.3
+pytest-asyncio==0.21.1
+hypothesis==6.92.1
+
+# Development Dependencies
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.1
+
+# Additional Audio Processing
+librosa==0.10.1
+soundfile==0.12.1
+
+# Async Support
+aiohttp==3.9.1
+asyncio==3.4.3
+
+# Data Validation
+pydantic==2.5.1
+
+# File Handling
+openpyxl==3.1.2
+
+# Logging Enhancement
+colorlog==6.8.0
+
+# Performance Monitoring
+psutil==5.9.6
+
+# Date/Time Handling
+python-dateutil==2.8.2
+
+# Regular Expressions (built-in, but for completeness)
+# regex==2023.10.3
+
+# JSON Schema Validation
+jsonschema==4.20.0

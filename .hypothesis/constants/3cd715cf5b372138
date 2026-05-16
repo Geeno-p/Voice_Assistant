@@ -1,0 +1,4 @@
+# file: C:\Users\geeno.perumal\Downloads\Voice_Assistant\voice_assistant\core\exceptions.py
+# hypothesis_version: 6.151.9
+
+['AI_SERVICE_ERROR', 'NETWORK_ERROR', 'Provide more context', 'RECOGNITION_ERROR', 'SYNTHESIS_ERROR', 'TIMEOUT_ERROR', 'VALIDATION_ERROR']

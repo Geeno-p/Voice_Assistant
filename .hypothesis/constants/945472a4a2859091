@@ -1,0 +1,4 @@
+# file: C:\Users\geeno.perumal\Downloads\Voice_Assistant\voice_assistant\core\models.py
+# hypothesis_version: 6.151.9
+
+[0.0, 1.0, 2000, 5000, 'ai_response', 'confidence', 'dates', 'dates must be a list', 'details', 'emails', 'error_code', 'format_type', 'greeting', 'greetings', 'id', 'id cannot be empty', 'id must be a string', 'information_request', 'intent', 'keywords', 'message', 'note_taking', 'parsed_date', 'patterns_json', 'phone_numbers', 'processing_time', 'raw_text', 'recovery_suggestions', 'summarization', 'task_management', 'text cannot be empty', 'timestamp', 'user_transcript']
